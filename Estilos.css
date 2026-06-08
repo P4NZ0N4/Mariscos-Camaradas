@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial,;
+    background-color: #ffffff;
+    color: #222;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+
+header{
+    background: linear-gradient(
+        rgb(220, 15, 15),
+        rgb(252, 250, 250)
+    );
+    color: rgb(0, 0, 0);
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1{
+    font-size: 2.2em;
+}
+
+.logo-img{
+    width: 250px;
+    height: auto;
+}
+
+nav a{
+    color: rgb(33, 21, 21);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #ffffff;
+}
+
+/* HERO */
+
+#hero{
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(
+        rgb(255, 255, 255),
+        rgb(255, 251, 251)
+    ),
+    url("mariscos.jpg");
+    background-size: cover;
+    background-position: center;
+    color: rgb(0, 0, 0);
+}
+
+#hero h1{
+    font-size: 3em;
+    margin-bottom: 30px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 15px 30px;
+    background: #d62828;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: #a61e1e;
+    transform: scale(1.05);
+}
+
+/* PLATILLOS */
+
+#somos-proya{
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#somos-proya h2{
+    margin-bottom: 20px;
+}
+
+.COMIDA{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.COMIDA img{
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(187, 7, 7, 0.874);
+    margin-bottom: 20px;
+}
+
+/* MISION VISION VALORES */
+
+#objetivos{
+    text-align: center;
+} 
+
+#objetivos .container{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.carta{
+    background: white;
+    width: 320px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(217, 6, 6, 0.892);
+}
+
+.carta h3{
+    color: #b10f0fe7;
+    margin-bottom: 15px;
+}
+
+.carta p{
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.carta button{
+    background: #cd0d0d;
+    color: rgb(232, 230, 230);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.carta button:hover{
+    background: #000000;
+}
+
+/* ORDENAR */
+
+#listo-para-ordenar{
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+}
+
+#listo-para-ordenar h2{
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer{
+    background: #cd0d0d;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+}
